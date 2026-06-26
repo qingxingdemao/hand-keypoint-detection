@@ -1,0 +1,43 @@
+# 编译产物
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.o
+*.so
+*.a
+*.exe
+ssne_ai_demo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 模型文件（如果太大，建议不上传或使用 Git LFS）
+*.m1model
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pb
+*.tflite
+
+# 日志和临时文件
+*.log
+*.raw
+*.bin
+__pycache__/
+*.pyc
+
+# SDK 和第三方库（如果不需要上传）
+../A1_SDK_SC132GS/
+output/
+install/
+*.tar.gz
+*.zip
+
+# 脚本（如果包含敏感路径）
+scripts/run.sh
